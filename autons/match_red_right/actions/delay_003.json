@@ -1,0 +1,35 @@
+{
+  "kind": "delay",
+  "index": 3,
+  "t_start_global": 14.52,
+  "t_end_global": 15,
+  "duration": 0.4800000000000004,
+  "pose_at_start": {
+    "x": -10.5,
+    "y": -35.5,
+    "theta": 7.853981633974483
+  },
+  "kinematics_at_start": {
+    "v": 0,
+    "omega": 0,
+    "curvature": 0
+  },
+  "state_before": {
+    "Intake": "SCORING",
+    "Wing": "EXTENDED",
+    "Tongue": "RETRACTED",
+    "Descore": "RETRACTED"
+  },
+  "steps": [
+    {
+      "t_offset": 0,
+      "changes": {}
+    }
+  ],
+  "state_after": {
+    "Intake": "SCORING",
+    "Wing": "EXTENDED",
+    "Tongue": "RETRACTED",
+    "Descore": "RETRACTED"
+  }
+}

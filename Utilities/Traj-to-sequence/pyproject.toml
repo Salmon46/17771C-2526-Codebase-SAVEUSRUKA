@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vex-traj-to-sequence"
+version = "1.0.0"
+description = "Trajectory generator and route annotator for a differential-drive VEX robot."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Team 17771C Robotics"}
+]
+keywords = ["robotics", "trajectory-optimization", "casadi", "ipopt", "vex"]
+dependencies = [
+    "casadi>=3.6.5",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.8.0",
+    "flet[all]>=1.2,<2",
+]
+
+[project.optional-dependencies]
+viz3d = [
+    "meshcat>=0.3.2",
+    "trimesh>=4.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.4.0",
+]
+
+[project.scripts]
+traj-gen = "traj_to_sequence.cli:main"
+route-annotator = "traj_to_sequence.annotator:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["traj_to_sequence*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+pythonpath = [".", "tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

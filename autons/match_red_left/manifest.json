@@ -1,0 +1,253 @@
+{
+  "source_csv": "optimal_run.csv",
+  "start_state": {
+    "Intake": "IDLE",
+    "Wing": "RETRACTED",
+    "Tongue": "RETRACTED",
+    "Descore": "RETRACTED"
+  },
+  "order": [
+    {
+      "kind": "motion",
+      "index": 0,
+      "t_start_global": 0,
+      "t_end_global": 1.1400000000000001,
+      "duration": 1.1400000000000001,
+      "num_points": 58,
+      "file": "segments/seg_000.csv"
+    },
+    {
+      "kind": "delay",
+      "index": 0,
+      "t_start_global": 1.16,
+      "t_end_global": 1.3800000000000001,
+      "duration": 0.2200000000000002,
+      "pose_at_start": {
+        "x": -46.50000000004574,
+        "y": 47.199999999964376,
+        "theta": -1.5707963259219158
+      },
+      "kinematics_at_start": {
+        "v": 0,
+        "omega": 0,
+        "curvature": 0
+      },
+      "state_before": {
+        "Intake": "IDLE",
+        "Wing": "RETRACTED",
+        "Tongue": "RETRACTED",
+        "Descore": "RETRACTED"
+      },
+      "steps": [
+        {
+          "t_offset": 0,
+          "changes": {
+            "Intake": "HOLDING",
+            "Tongue": "EXTENDED"
+          }
+        }
+      ],
+      "state_after": {
+        "Intake": "HOLDING",
+        "Wing": "RETRACTED",
+        "Tongue": "EXTENDED",
+        "Descore": "RETRACTED"
+      },
+      "file": "actions/delay_000.json"
+    },
+    {
+      "kind": "motion",
+      "index": 1,
+      "t_start_global": 1.4000000000000001,
+      "t_end_global": 1.84,
+      "duration": 0.43999999999999995,
+      "num_points": 23,
+      "file": "segments/seg_001.csv"
+    },
+    {
+      "kind": "delay",
+      "index": 1,
+      "t_start_global": 1.86,
+      "t_end_global": 2.84,
+      "duration": 0.9799999999999998,
+      "pose_at_start": {
+        "x": -53.999999999909434,
+        "y": 47.20000000000001,
+        "theta": -1.5707963267947809
+      },
+      "kinematics_at_start": {
+        "v": 0,
+        "omega": 0,
+        "curvature": 0
+      },
+      "state_before": {
+        "Intake": "HOLDING",
+        "Wing": "RETRACTED",
+        "Tongue": "EXTENDED",
+        "Descore": "RETRACTED"
+      },
+      "steps": [
+        {
+          "t_offset": 0,
+          "changes": {}
+        }
+      ],
+      "state_after": {
+        "Intake": "HOLDING",
+        "Wing": "RETRACTED",
+        "Tongue": "EXTENDED",
+        "Descore": "RETRACTED"
+      },
+      "file": "actions/delay_001.json"
+    },
+    {
+      "kind": "motion",
+      "index": 2,
+      "t_start_global": 2.86,
+      "t_end_global": 3.6,
+      "duration": 0.7400000000000002,
+      "num_points": 38,
+      "file": "segments/seg_002.csv"
+    },
+    {
+      "kind": "delay",
+      "index": 2,
+      "t_start_global": 3.62,
+      "t_end_global": 7.6000000000000005,
+      "duration": 3.9800000000000004,
+      "pose_at_start": {
+        "x": -32.00000000005285,
+        "y": 47.20000000000003,
+        "theta": -1.5707963267947198
+      },
+      "kinematics_at_start": {
+        "v": 0,
+        "omega": 0,
+        "curvature": 0
+      },
+      "state_before": {
+        "Intake": "HOLDING",
+        "Wing": "RETRACTED",
+        "Tongue": "EXTENDED",
+        "Descore": "RETRACTED"
+      },
+      "steps": [
+        {
+          "t_offset": 0,
+          "changes": {
+            "Intake": "SCORING",
+            "Tongue": "RETRACTED"
+          }
+        },
+        {
+          "t_offset": 3.7,
+          "changes": {
+            "Intake": "HOLDING"
+          }
+        }
+      ],
+      "state_after": {
+        "Intake": "HOLDING",
+        "Wing": "RETRACTED",
+        "Tongue": "RETRACTED",
+        "Descore": "RETRACTED"
+      },
+      "file": "actions/delay_002.json"
+    },
+    {
+      "kind": "motion",
+      "index": 3,
+      "t_start_global": 7.62,
+      "t_end_global": 10.88,
+      "duration": 3.2600000000000007,
+      "num_points": 164,
+      "file": "segments/seg_003.csv"
+    },
+    {
+      "kind": "delay",
+      "index": 3,
+      "t_start_global": 10.9,
+      "t_end_global": 13.88,
+      "duration": 2.9800000000000004,
+      "pose_at_start": {
+        "x": -13.999999999897687,
+        "y": 14.000000000184373,
+        "theta": -7.0685834702418955
+      },
+      "kinematics_at_start": {
+        "v": 0,
+        "omega": 0,
+        "curvature": 0
+      },
+      "state_before": {
+        "Intake": "HOLDING",
+        "Wing": "RETRACTED",
+        "Tongue": "RETRACTED",
+        "Descore": "RETRACTED"
+      },
+      "steps": [
+        {
+          "t_offset": 0,
+          "changes": {
+            "Intake": "MIDDLESCORING",
+            "Wing": "EXTENDED"
+          }
+        }
+      ],
+      "state_after": {
+        "Intake": "MIDDLESCORING",
+        "Wing": "EXTENDED",
+        "Tongue": "RETRACTED",
+        "Descore": "RETRACTED"
+      },
+      "file": "actions/delay_003.json"
+    },
+    {
+      "kind": "motion",
+      "index": 4,
+      "t_start_global": 13.9,
+      "t_end_global": 15.6,
+      "duration": 1.6999999999999993,
+      "num_points": 86,
+      "file": "segments/seg_004.csv"
+    },
+    {
+      "kind": "delay",
+      "index": 4,
+      "t_start_global": 15.620000000000001,
+      "t_end_global": 15.700000000000001,
+      "duration": 0.08000000000000007,
+      "pose_at_start": {
+        "x": -10.500000000018916,
+        "y": 35.49999999974018,
+        "theta": -4.712388981268625
+      },
+      "kinematics_at_start": {
+        "v": 0,
+        "omega": 0,
+        "curvature": 0
+      },
+      "state_before": {
+        "Intake": "MIDDLESCORING",
+        "Wing": "EXTENDED",
+        "Tongue": "RETRACTED",
+        "Descore": "RETRACTED"
+      },
+      "steps": [
+        {
+          "t_offset": 0,
+          "changes": {
+            "Intake": "IDLE"
+          }
+        }
+      ],
+      "state_after": {
+        "Intake": "IDLE",
+        "Wing": "EXTENDED",
+        "Tongue": "RETRACTED",
+        "Descore": "RETRACTED"
+      },
+      "file": "actions/delay_004.json"
+    }
+  ]
+}

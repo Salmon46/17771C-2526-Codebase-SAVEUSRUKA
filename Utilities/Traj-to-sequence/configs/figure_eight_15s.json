@@ -1,0 +1,21 @@
+{
+  "name": "mpc_figure_eight_15s",
+  "description": "Figure eight used to test the path tracker",
+  "time_limit_s": 15.0,
+  "start_pose": {"x": -36.0, "y": -27.5, "theta_deg": 45.0},
+  "solver": {
+    "integrator": "trapezoidal",
+    "max_iter": 2000,
+    "tol": 1e-4
+  },
+  "waypoints": [
+    {"x": -18.0, "y": -22.5, "theta_deg": 90.0, "reverse": false, "stop": false, "delay": 0.0},
+    {"x": 0.0, "y": -27.5, "theta_deg": 135.0, "reverse": false, "stop": false, "delay": 0.0},
+    {"x": 18.0, "y": -32.5, "theta_deg": 90.0, "reverse": false, "stop": false, "delay": 0.0},
+    {"x": 36.0, "y": -27.5, "theta_deg": 45.0, "reverse": false, "stop": false, "delay": 0.0},
+    {"x": 18.0, "y": -22.5, "theta_deg": 270.0, "reverse": false, "stop": false, "delay": 0.0},
+    {"x": 0.0, "y": -27.5, "theta_deg": 225.0, "reverse": false, "stop": false, "delay": 0.0},
+    {"x": -18.0, "y": -32.5, "theta_deg": 270.0, "reverse": false, "stop": false, "delay": 0.0},
+    {"x": -36.0, "y": -27.5, "theta_deg": 315.0, "reverse": false, "stop": true, "delay": 0.5, "label": "loop_finish"}
+  ]
+}

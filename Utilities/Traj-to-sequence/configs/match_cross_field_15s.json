@@ -1,0 +1,17 @@
+{
+  "name": "match_cross_field_15s",
+  "description": "15 second match run around the center structure and long goals",
+  "time_limit_s": 15.0,
+  "start_pose": {"x": -48.0, "y": -24.0, "theta_deg": 90.0},
+  "solver": {
+    "integrator": "trapezoidal",
+    "max_iter": 2000,
+    "tol": 1e-4
+  },
+  "waypoints": [
+    {"x": -22.0, "y": -22.0, "theta_deg": 45.0, "reverse": false, "stop": false, "delay": 0.0, "label": "approach_center"},
+    {"x": 22.0, "y": 24.0, "theta_deg": 45.0, "reverse": false, "stop": true, "delay": 0.8, "label": "mid_pickup"},
+    {"x": 34.0, "y": 47.24, "theta_deg": 90.0, "reverse": true, "stop": true, "delay": 1.5, "label": "ne_goal_score"},
+    {"x": 54.0, "y": 47.24, "theta_deg": 90.0, "reverse": false, "stop": true, "delay": 0.6, "label": "ne_loader_touch"}
+  ]
+}

@@ -1,0 +1,121 @@
+/* This is an auto-generated file made from optimization engine: https://crates.io/crates/optimization_engine */
+
+#pragma once
+
+
+
+#include <cstdarg>
+#include <cstdint>
+#include <cstdlib>
+#include <ostream>
+#include <new>
+
+/// Number of decision variables
+static const uintptr_t STACK3_LTV_RICH_N60_NUM_DECISION_VARIABLES = 120;
+
+/// Number of parameters
+static const uintptr_t STACK3_LTV_RICH_N60_NUM_PARAMETERS = 373;
+
+/// Number of parameters associated with augmented Lagrangian
+static const uintptr_t STACK3_LTV_RICH_N60_N1 = 0;
+
+/// Number of penalty constraints
+static const uintptr_t STACK3_LTV_RICH_N60_N2 = 0;
+
+/// stack3_ltv_rich_N60 version of ExitStatus
+/// Structure: `stack3_ltv_rich_N60ExitStatus`
+enum class stack3_ltv_rich_N60ExitStatus {
+  /// The algorithm has converged
+  ///
+  /// All termination criteria are satisfied and the algorithm
+  /// converged within the available time and number of iterations
+  stack3_ltv_rich_N60Converged,
+  /// Failed to converge because the maximum number of iterations was reached
+  stack3_ltv_rich_N60NotConvergedIterations,
+  /// Failed to converge because the maximum execution time was reached
+  stack3_ltv_rich_N60NotConvergedOutOfTime,
+  /// If the gradient or cost function cannot be evaluated internally
+  stack3_ltv_rich_N60NotConvergedCost,
+  /// Computation failed and NaN/Infinite value was obtained
+  stack3_ltv_rich_N60NotConvergedNotFiniteComputation,
+};
+
+/// Solver cache (structure `stack3_ltv_rich_N60Cache`)
+///
+struct stack3_ltv_rich_N60Cache;
+
+/// stack3_ltv_rich_N60 version of AlmOptimizerStatus
+/// Structure: `stack3_ltv_rich_N60SolverStatus`
+///
+struct stack3_ltv_rich_N60SolverStatus {
+  /// Exit status
+  stack3_ltv_rich_N60ExitStatus exit_status;
+  /// Number of outer iterations
+  unsigned long num_outer_iterations;
+  /// Total number of inner iterations
+  ///
+  /// This is the sum of the numbers of iterations of
+  /// inner solvers
+  unsigned long num_inner_iterations;
+  /// Norm of the fixed-point residual of the the problem
+  double last_problem_norm_fpr;
+  /// Total solve time
+  unsigned long long solve_time_ns;
+  /// Penalty value
+  double penalty;
+  /// Norm of delta y divided by the penalty parameter
+  double delta_y_norm_over_c;
+  /// Norm of F2(u)
+  double f2_norm;
+  /// Value of cost function at solution
+  double cost;
+  /// Lagrange multipliers
+  const double *lagrange;
+};
+
+extern "C" {
+
+/// Allocate memory and setup the solver
+stack3_ltv_rich_N60Cache *stack3_ltv_rich_n60_new();
+
+/// Solve the parametric optimization problem for a given parameter
+///
+///
+/// # Arguments:
+/// - `instance`: re-useable instance of AlmCache, which should be created using
+///   `stack3_ltv_rich_n60_new` (and should be destroyed once it is not
+///   needed using `stack3_ltv_rich_n60_free`
+/// - `u`: (on entry) initial guess of solution, (on exit) solution
+///   (length: `STACK3_LTV_RICH_N60_NUM_DECISION_VARIABLES`)
+/// - `params`:  static parameters of the optimizer
+///   (length: `STACK3_LTV_RICH_N60_NUM_PARAMETERS`)
+/// - `y0`: Initial guess of Lagrange multipliers (if `0`, the default will
+///   be used; length: `STACK3_LTV_RICH_N60_N1`)
+/// - `c0`: Initial penalty parameter (provide `0` to use the default initial
+///   penalty parameter
+///
+///
+/// # Returns:
+/// Instance of `stack3_ltv_rich_N60SolverStatus`, with the solver status
+/// (e.g., number of inner/outer iterations, measures of accuracy, solver time,
+/// and the array of Lagrange multipliers at the solution).
+///
+///
+///
+/// # Safety
+/// All arguments must have been properly initialised
+stack3_ltv_rich_N60SolverStatus stack3_ltv_rich_n60_solve(stack3_ltv_rich_N60Cache *instance,
+                                                          double *u,
+                                                          const double *params,
+                                                          const double *y0,
+                                                          const double *c0);
+
+/// Deallocate the solver's memory, which has been previously allocated
+/// using `stack3_ltv_rich_n60_new`
+///
+///
+/// # Safety
+/// All arguments must have been properly initialised
+void stack3_ltv_rich_n60_free(stack3_ltv_rich_N60Cache *instance);
+
+} // extern "C"

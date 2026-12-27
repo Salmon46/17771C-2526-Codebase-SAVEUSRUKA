@@ -1,0 +1,54 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.bin
+*.elf
+
+# PROS
+bin/
+.vscode/
+.cache/
+compile_commands.json
+temp.log
+temp.errors
+*.ini
+.d/
+
+# Python Virtual Environments & Cache
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.env/
+dist/
+build/
+
+# Embedded third-party checkouts & node caches
+allwpilib*/
+Utilities/Traj-to-sequence/path.jerryio/
+node_modules/
+
+# MCL Logs
+*.mcllog
+
+# Large 3D field asset (lightweight Field-NO-BALLS.glb remains tracked)
+Utilities/Traj-to-sequence/Field.glb
+
+# Local Generated Trajectory CSV Outputs (auton bundles under autons/ remain tracked)
+Utilities/Traj-to-sequence/optimal_run.csv
+Utilities/Traj-to-sequence/outputs/
+
+# OpEn Generated Rust Workspaces
+Utilities/OpEn-Solver-Gen/vex_mpc_workspace/*
+!Utilities/OpEn-Solver-Gen/vex_mpc_workspace/.gitkeep
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+Utilities/MCL/diagnostic_view.html
